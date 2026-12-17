@@ -1,0 +1,6 @@
+Comment,Designator,Footprint,LCSC Part #,Quantity,JLCPCB Part Type,Est. Unit Price (USD),Est. Extended Price (USD),Notes
+NT3H2111W0FHKH (NFC Tag IC),U1,XQFN-8_1.6x1.6mm_P0.5mm,C284795,1,Extended,0.55,0.55,"NXP NTAG I2C Plus 2k (13.56 MHz, energy harvesting VOUT); verify pinout vs. schematic"
+LED Red/White 0603/0805,D1,LED_0805_2012Metric,C84256,1,Basic,0.01,0.01,0805 SMD LED (pitch ~1.88 mm from F_Paste); verify forward color/voltage
+1k Resistor 1% 1/10W,R1,R_0603_1608Metric,C21190,1,Basic,0.005,0.005,0603 SMD resistor (pitch ~1.65 mm); LED current limiter - confirm value from schematic
+22pF 50V C0G/NP0 Capacitor,C1,C_0603_1608Metric,C1653,1,Basic,0.008,0.008,0603 SMD capacitor (pitch ~1.55 mm); antenna tuning cap - confirm value from schematic
+NFC PCB Coil Antenna,AE1,PCB_Trace_Antenna,N/A (DNP),0,Do Not Place,0.0,0.0,Etched directly on PCB copper layer; no component needed
